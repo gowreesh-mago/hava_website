@@ -4,13 +4,13 @@
 <section class="hero hero--overview">
   <div class="hero-copy">
     {{ with .Params.eyebrow }}
-    <div class="eyebrow eyebrow--red hero-eyebrow">{{ range $i, $e := . }}<span{{ if $i }} class="muted"{{ end }}>{{ $e }}</span>{{ end }}</div>
+    <a class="eyebrow hero-badge" href="https://dsc.uva.nl/" target="_blank" rel="noopener"><span class="hero-badge-mark" aria-hidden="true"></span><span>{{ delimit . " · " }}</span></a>
     {{ end }}
     <h1>{{ .Params.headline | default .Title }}</h1>
     <div class="hero-prose">{{ .Content }}</div>
     <div class="hero-actions">
       <a class="btn btn--solid" href="{{ "projects/" | relURL }}">The seven projects &rarr;</a>
-      <a class="text-link" href="#outreach">Upcoming events &rarr;</a>
+      <a class="text-link" href="https://dsc.uva.nl/" target="_blank" rel="noopener">About the DSC &nearr;</a>
     </div>
   </div>
   {{ with index (where .Site.Data.outreach "vimeo" "ne" nil) 0 }}

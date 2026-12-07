@@ -47,6 +47,25 @@
 </section>
 {{ end }}
 
+{{ with $t.dsc }}
+<section class="section team-section" aria-labelledby="dsc-heading">
+  <div class="section-head">
+    <h2 id="dsc-heading">UvA Data Science Centre</h2>
+    <a class="eyebrow eyebrow--link" href="https://dsc.uva.nl/" target="_blank" rel="noopener">dsc.uva.nl &nearr;</a>
+  </div>
+  <div class="people-grid">
+    {{ range . }}{{ $p := . }}
+    <div class="person-card">
+      <div class="person-media">
+        {{ with .photo }}<img class="person-photo" src="{{ . | relURL }}" alt="" loading="lazy" width="320" height="320">{{ else }}<div class="person-photo person-initials" aria-hidden="true">{{ range split .name " " }}{{ substr . 0 1 }}{{ end }}</div>{{ end }}
+      </div>
+      <h3>{{ with .website }}<a href="{{ . }}" target="_blank" rel="noopener">{{ $p.name }}</a>{{ else }}{{ .name }}{{ end }}</h3>
+      <p class="person-role mono">{{ .role }}</p>
+    </div>
+    {{ end }}
+  </div>
+</section>
+{{ end }}
 
 <script>
 (function(){

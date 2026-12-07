@@ -81,3 +81,12 @@ copis:
 leadership:
   - { name: "Cees Snoek", sortName: "Snoek",    photo: "images/cees_snoek.jpg",    affiliations: [fnwi, ivi] }
   - { name: "Pascal Mettes", sortName: "Mettes", photo: "images/pascal_mettes.jpg", affiliations: [fnwi, ivi] }
+
+# UvA Data Science Centre coordinating team (supports HAVA-Lab as a DSC lighthouse project).
+# Checked Dec 2026 against dsc.uva.nl and UvA news; update when the DSC team changes.
+# Photos: Paul from his NISO profile, Boy from his UvA profile, Krish from the DSC article introducing him.
+# Add `photo:` for anyone without one; until then the card shows their initials.
+dsc:
+  - { name: "Paul Groth",   role: "Scientific Director",  photo: "images/dsc/paul_groth.jpg",   website: "https://www.uva.nl/en/profile/g/r/p.t.groth/p.t.groth.html" }
+  - { name: "Boy Menist",   role: "Operational Director", photo: "images/dsc/boy_menist.jpg",   website: "https://www.uva.nl/en/profile/b.n.j.menist" }
+  - { name: "Krish Raghav", role: "Community Manager",    photo: "images/dsc/krish_raghav.jpg", website: "https://dsc.uva.nl/content/news/2026/02/meet-community-manager-krish-raghav.html" }

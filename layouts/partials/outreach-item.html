@@ -6,7 +6,8 @@
     {{ with .date }}<time datetime="{{ . }}"><span class="media-day">{{ dateFormat "02" . }}</span><span class="media-month">{{ dateFormat "Jan 2006" . }}</span></time>{{ else }}<span class="media-month">Ongoing</span>{{ end }}
   </div>
   <div class="media-body">
-    <div class="eyebrow"><span class="red">{{ .type }}</span>{{ with .outlet }}<span>{{ . }}</span>{{ end }}</div>
+    {{ $o := .outlet | default "" }}
+    <div class="eyebrow"><span class="red">{{ .type }}</span>{{ with .outlet }}<span>{{ . }}</span>{{ end }}{{ if or (in $o "DSC") (in $o "Data Science Centre") }}<span class="dsc-tag">With DSC</span>{{ end }}</div>
     <h3>{{ if $href }}<a href="{{ $href }}"{{ if $ext }} target="_blank" rel="noopener"{{ end }}>{{ .title }}</a>{{ else }}{{ .title }}{{ end }}</h3>
     {{ with .summary }}<p>{{ . }}</p>{{ end }}
     {{ with .presenters }}<ul class="event-presenters">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}

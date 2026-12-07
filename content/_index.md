@@ -8,4 +8,4 @@ eyebrow:
   - "Lighthouse project"
 ---
 
-HAVA-Lab, the Human-Aligned Video AI Laboratory, is one of the DSC lighthouse projects at the UvA, spanning 7 faculties. Seven PhD researchers and ten principal investigators study how AI that interprets video can align with human values.
+HAVA-Lab, the Human-Aligned Video AI Laboratory, is **one of the DSC lighthouse projects at the UvA**, spanning 7 faculties. Seven PhD researchers and ten principal investigators study how AI that interprets video can align with human values.
